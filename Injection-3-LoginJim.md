@@ -1,5 +1,6 @@
 ### Technique used
 - SQL Injection
+- Authentication bypass
 
 ### Tool used
 - Web Browser
@@ -10,9 +11,10 @@
 
 ### How to reproduce
 - Navigate to the login page at `/#/login`
-- In the email field, enter: `jim@juice-sh.op '--`
-- Everything after `--` will be ignored (treated as comment)
+- In the email field, enter: `jim@juice-sh.op'--`
+- The single quote `'` breaks out of the SQL string
+- Everything after `--` will be ignored (treated as SQL comment)
 - Enter any password (ignored)
 
 ### Flag
-- 
+-
