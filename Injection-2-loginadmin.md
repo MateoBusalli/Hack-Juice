@@ -1,6 +1,7 @@
 ### Technique used
 - SQL Injection
 - Authentication bypass
+- Privilege escalation
 
 ### Tool used
 - Web Browser
