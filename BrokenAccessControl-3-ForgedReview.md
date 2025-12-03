@@ -5,7 +5,7 @@
 
 ### Tool used
 - Web Browser
-- Browser DevTools (Network tab, Console)
+- Browser DevTools
 
 ### Attack Type
 - Broken Access Control
