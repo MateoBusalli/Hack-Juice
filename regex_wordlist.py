@@ -12,7 +12,3 @@ with open("password.txt", "w") as f:
                     print(f"{count}: {word}")
                     f.write(word + "\n")
                 word = "support" + ''.join(digits) + special
-                if len(word) >= 12 and len(word) <= 30:
-                    count += 1
-                    print(f"{count}: {word}")
-                    f.write(word + "\n")
