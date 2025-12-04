@@ -11,4 +11,3 @@ with open("password.txt", "w") as f:
                     count += 1
                     print(f"{count}: {word}")
                     f.write(word + "\n")
-                word = "support" + ''.join(digits) + special
