@@ -4,7 +4,7 @@
 
 ### Tool used
 - Web Browser
-- YWayback Machine
+- Wayback Machine
 
 ### Attack Type
 - Sensitive Data Exposure
