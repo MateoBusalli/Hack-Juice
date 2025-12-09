@@ -15,7 +15,3 @@
 - Decode from ROT13 using `echo` + `tr 'A-Za-z' 'N-ZA-Mn-za-m'`
   Result: `/the/devs/are/so/funny/they/hid/an/easter/egg/within/the/easter/egg`
 - Navigate to the decoded path
-
-### Flag    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-
-- 

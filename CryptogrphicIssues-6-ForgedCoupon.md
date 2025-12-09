@@ -16,6 +16,3 @@
 - Encode it back using Z85 encoder
 - Use the new coupon code when buying something
 - Coupon is applied
-
-### Flag
-- 

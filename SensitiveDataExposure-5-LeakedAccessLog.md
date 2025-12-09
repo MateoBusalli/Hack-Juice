@@ -22,5 +22,3 @@
 - Bruteforce the email with the password found
     - Email: `J12934@juice-sh.op`
     - Password: `0Y8rMnww$*9VFYE§59-!Fg1L6t&6lB`
-### Flag
-- 

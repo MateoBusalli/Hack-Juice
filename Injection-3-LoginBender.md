@@ -15,6 +15,3 @@
 - The single quote `'` breaks out of the SQL string
 - Everything after `--` will be ignored (treated as SQL comment)
 - Enter any password (ignored)
-
-### Flag
-- 

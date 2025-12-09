@@ -19,6 +19,3 @@
 - Searching for `Rippertuer Special Juice ingredients` leads to a pastebin on `https://pastebin.com/90dUgd7s` where the full list of ingredients is shared
 - In the `Hueteroneel` ingredient description it's written `this coupled with Eurogium Edule was sometimes found fatal`
 - `Hueteroneel`and `Eurogium Edule` are the unsafe ingredients
-
-### Flag
-- 

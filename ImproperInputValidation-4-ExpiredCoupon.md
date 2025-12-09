@@ -13,6 +13,3 @@
 - Change system date to 8th March 2022
 - When buying something use coupon `WMNSDY2022`
 - Coupon is applied
-
-### Flag
-- 

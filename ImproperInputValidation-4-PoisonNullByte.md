@@ -13,8 +13,5 @@
 - Bypass type download restriction by editing url: `/#/ftp/package.json.bak.bak%2500.md`
 - `%2500` allows bypass (null byte)
 
-### Flag
-- 
-
 ### Note
 - Got it while doing the Easter Egg challenge.

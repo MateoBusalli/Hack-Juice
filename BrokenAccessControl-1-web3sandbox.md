@@ -8,6 +8,3 @@
 
 ### How to reproduce
 - Add challenge title to URL path: `/#/web3-sandbox`
-
-### Flag
-- 

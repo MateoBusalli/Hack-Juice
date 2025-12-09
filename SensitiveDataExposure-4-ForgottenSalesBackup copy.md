@@ -12,6 +12,3 @@
 - Find the file `coupons_2013.md.bak`
 - Bypass type download restriction by editing url: `/ftp/coupons_2013.md.bak%2500.md`
 - `%2500` allows bypass (null byte)
-
-### Flag
-- 

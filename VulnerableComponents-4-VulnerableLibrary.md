@@ -17,6 +17,3 @@
 - See that it uses `sanitize-html` version `1.4.2`
 - Google `sanitize-html 1.4.2 vulnerability`
 - Confirmation of vulnerability on `https://security.snyk.io/package/npm/sanitize-html/1.4.2`
-
-### Flag
-- 

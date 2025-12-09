@@ -31,6 +31,3 @@
 - Login to `/login` with the credentials:
   - Email: `support@juice-sh.op`
   - Password: `J6aVjTgOpRs@?5l!Zkq2AYnCE@RF$P`
-
-### Flag
-- 

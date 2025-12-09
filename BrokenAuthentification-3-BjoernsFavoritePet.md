@@ -17,6 +17,3 @@
 - Enter Bjoern's email: `bjoern@owasp.org `
 - Answer: `Zaya`
 - Set new password
-
-### Flag
-- 

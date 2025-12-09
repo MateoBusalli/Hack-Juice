@@ -14,6 +14,3 @@
 - Research Bender's background from Futurama (OSINT)
 - Answer: `Stop'n'Drop`
 - Set new password
-
-### Flag
-- 
