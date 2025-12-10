@@ -15,7 +15,7 @@
 - Security Misconfiguration
 
 ### How to reproduce
-- Go to `/ftp/`
+- Navigate to `/ftp/`
 - Download `incident-support.kdbx`
 - Use `keepass2john` to convert the KeePass database to a hash format compatible with JohnTheRipper
 - Command: `keepass2john incident-support.kdbx > keepasshash.txt`

@@ -72,6 +72,7 @@
       "email": "wurstbrot@juice-sh.op",
       "password": "9ad5b0492bbe528583e128d2a8941de4",
       "role": "admin",
+      "totpsecret": "IFTXE3SPOEYVURT2MRYGI52TKJ4HC3KH",
     },
     {
       "id": 11,

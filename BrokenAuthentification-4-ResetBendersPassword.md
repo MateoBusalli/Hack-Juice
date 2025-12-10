@@ -9,7 +9,7 @@
 - Broken Authentication
 
 ### How to reproduce
-- Go to `/#/forgot-password`
+- Navigate to `/#/forgot-password`
 - Enter Bender's email: `bender@juice-sh.op`
 - Research Bender's background from Futurama (OSINT)
 - Answer: `Stop'n'Drop`

@@ -8,7 +8,7 @@
 - Keyboard
 
 ### How to reproduce
-- Go to `/ftp/` url
+- Navigate to `/ftp/` url
 - Find the file `package.json.bak.bak`
 - Bypass type download restriction by editing url: `/ftp/package.json.bak.bak%2500.md`
 - `%2500` allows bypass (null byte)

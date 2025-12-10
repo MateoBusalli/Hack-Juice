@@ -10,7 +10,7 @@
 - Sensitive Data Exposure
 
 ### How to reproduce
-- Go to OWASP Juice Shop social media (e.g., Twitter, Facebook) and find a post that seems automated.
+- Navigate to OWASP Juice Shop social media (e.g., Twitter, Facebook) and find a post that seems automated.
 - Notice that the post contains a link to a GitHub repository (`https://github.com/juice-shop/juice-shop/releases/tag/v18.0.0`)
 - On the V18.0.0 release page, compare it with the previous release (V17.9.1) by clicking on "Compare changes" link and check changed files.
 - Look for the `leakedApiKeyChallenge()` by using ctrl+f and searching `leak`

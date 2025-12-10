@@ -8,9 +8,9 @@
 - Keyboard
 
 ### How to reproduce
-- Go to `/ftp/` url
-- Go to `eastere.gg`
-- Bypass type download restriction by editing url: `/#/ftp/package.json.bak.bak%2500.md`
+- Navigate to `/ftp/` url
+- Navigate to `eastere.gg`
+- Bypass type download restriction by editing url and doing a null byte injection: `/#/ftp/package.json.bak.bak%2500.md`
 - `%2500` allows bypass (null byte)
 
 ### Note
