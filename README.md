@@ -25,5 +25,8 @@ Each markdown file follows a consistent structure to provide clarity and ease of
 - **Attack Type**: Indicates the category of the vulnerability being exploited.
 - **How to reproduce**: Step-by-step instructions on how to reproduce the vulnerability and complete the challenge.
 
+## All realized challenges
+- 
+
 ### Author
 - Matéo Busalli - Epitech 2025
