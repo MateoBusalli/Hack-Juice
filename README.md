@@ -25,8 +25,60 @@ Each markdown file follows a consistent structure to provide clarity and ease of
 - **Attack Type**: Indicates the category of the vulnerability being exploited.
 - **How to reproduce**: Step-by-step instructions on how to reproduce the vulnerability and complete the challenge.
 
-## All realized challenges
-- 
+## All completed challenges
+- Web3 Sandbox
+- Login Admin
+- Error Handling
+- Score Board
+- Admin Section
+- Five-Star Feedback
+- Privacy Policy
+- Bully Chatbot
+- Meta Geo Stalking
+- Visual Geo Stalking
+- View Basket
+- Password Strength
+- Deprecated Interface
+- Security Policy
+- DOM XSS
+- Login Jim
+- Login Bender
+- Poison Null Byte
+- Easter Egg
+- Forgotten Sales Backup
+- Forgotten Developer Backup
+- Misplaced Signature File
+- Confidential Document
+- Database Schema
+- User Credentials
+- Reset Bender's Password
+- Login MC SafeSearch
+- Bjoern's Favorite Pet
+- Nested Easter Egg
+- Forged Feedback
+- GDPR Data Erasure
+- Forged Review
+- Reset Uvogin's Password
+- Leaked Unsafe Product
+- Christmas Special
+- Zero Stars
+- Vulnerable Library
+- Access Log
+- Repetitive Registration
+- Upload Type
+- Empty User Registration
+- Outdated Allowlist
+- Login Support Team
+- Forged Coupon
+- Expired Coupon
+- Privacy Policy Inspection
+- NFT Takeover
+- Leaked Access Logs
+- Leaked API Key
+- Two Factor Authentication
+- CAPTCHA Bypass
+
+Please note that only the challenges with a difficulty level of 3 or higher are documented in this repository.
 
 ### Author
 - Matéo Busalli - Epitech 2025
