@@ -1,17 +1,66 @@
-### Technique used
-- SQL Injection
-- Authentication bypass
+## methodology
 
-### Tool used
+### Steps followed
+1. Navigate to login page at `/#/login`
+2. Target Jim's account: `jim@juice-sh.op`
+3. Enter SQL injection payload in email field: `jim@juice-sh.op'--`
+4. Enter any password (will be ignored)
+5. Submit login form
+6. SQL comment (`--`) causes password validation to be skipped
+7. Successfully bypass authentication and access Jim's account
+
+### Techniques used
+- **SQL Injection**
+- **SQL comment injection**
+- **Authentication bypass**
+
+### Tools used
 - Web Browser
 - Keyboard
 
-### Attack Type
-- Injection
+## vulnerabilities
 
-### How to reproduce
-- Navigate to the login page at `/#/login`
-- In the email field, enter: `jim@juice-sh.op'--`
-- The single quote `'` breaks out of the SQL string
-- Everything after `--` will be ignored (treated as SQL comment)
-- Enter any password (ignored)
+### Vulnerability type
+- **Injection**
+- **Broken Authentication**
+
+### Affected components
+- Login authentication system
+- SQL query construction for user authentication
+- Password verification logic
+
+### Severity level
+- **Critical**: Complete authentication bypass allowing account takeover
+
+## risks
+
+### Business impact
+- **Account takeover**: Unauthorized access to user accounts
+- **Data breach**: Access to personal user data and order history
+- **Privacy violations**: Unauthorized access to confidential information
+- **Identity theft**: Ability to impersonate legitimate users
+- **Reputational damage**: Loss of customer trust in security
+- **Legal liability**: GDPR and compliance violations
+
+## actions
+
+### Risk mitigation strategies
+- Implement parameterized queries for all authentication queries
+- Deploy web application firewall to detect injection attempts
+- Add rate limiting on login attempts
+- Enable security monitoring and alerting
+
+### Remediation fixes
+- Use parameterized queries
+- Validate email format strictly
+- Escape special characters
+- Lock account after failed login attempts
+- Add CAPTCHA
+
+### Best security practices
+- Never concatenate user input into SQL queries
+- Always use parameterized queries
+- Implement strong input validation with whitelist approach
+- Regular security code reviews and pentesting
+- Implement audit logging
+- Never expose detailed error messages to users

@@ -80,5 +80,5 @@ Each markdown file follows a consistent structure to provide clarity and ease of
 
 Please note that only the challenges with a difficulty level of 3 or higher are documented in this repository.
 
-### Author
+## Author
 - Matéo Busalli - Epitech 2025
