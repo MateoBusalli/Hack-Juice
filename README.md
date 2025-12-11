@@ -19,11 +19,25 @@ Files are named according to the category, challenge difficulty, and challenge n
 Difficulty levels are ranked from 1 to 6, with 1 being the easiest and 6 being the most challenging.
 
 ## Structure of Each Markdown File
-Each markdown file follows a consistent structure to provide clarity and ease of understanding. The structure includes:
-- **Technique used**: Lists the techniques employed to exploit the vulnerability.
-- **Tool used**: Specifies the tools utilized during the exploitation process.
-- **Attack Type**: Indicates the category of the vulnerability being exploited.
-- **How to reproduce**: Step-by-step instructions on how to reproduce the vulnerability and complete the challenge.
+Each markdown file follows a comprehensive structure to provide clarity, detailed security analysis, and actionable remediation guidance. The structure includes:
+
+### methodology
+- **Steps followed**
+- **Techniques used**
+- **Tools used**
+
+### vulnerabilities
+- **Vulnerability type**
+- **Affected components**
+- **Severity level**
+
+### risks
+- **Business impact**
+
+### actions
+- **Risk mitigation strategies**
+- **Remediation fixes**
+- **Best security practices**
 
 ## All completed challenges
 - Web3 Sandbox
