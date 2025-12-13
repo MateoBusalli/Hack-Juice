@@ -91,6 +91,14 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - Leaked API Key
 - Two Factor Authentication
 - CAPTCHA Bypass
+- Manipulate Basket
+- Login Amy
+- Change Bender's Password
+- Multiple Likes
+- NoSQL DoS
+- NoSQL Manipulation
+- NoSQL Exfiltration
+- Kill Chatbot
 
 Please note that only the challenges with a difficulty level of 3 or higher are documented in this repository.
 
