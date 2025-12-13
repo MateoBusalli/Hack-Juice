@@ -1,17 +1,19 @@
 ## methodology
 
 ### Steps followed
-1. Navigate to `/ftp/` directory
-2. Discover file `package.json.bak.bak` (double backup extension)
-3. Attempt direct download (blocked by file type restriction)
-4. Apply null byte injection technique
-5. Modify URL to: `/ftp/package.json.bak.bak%2500.md`
-6. Bypass file type validation using encoded null byte
-7. Successfully download developer backup file
-8. Analyze package.json for sensitive information, dependencies, and configuration
+1. Start a bruteforce on `https://ctf.juice.cyber.epitest.eu/` using `dirb` with provided wordlist
+2. Navigate to `/ftp/` directory
+3. Discover file `package.json.bak.bak` (double backup extension)
+4. Attempt direct download (blocked by file type restriction)
+5. Apply null byte injection technique
+6. Modify URL to: `/ftp/package.json.bak.bak%2500.md`
+7. Bypass file type validation using encoded null byte
+8. Successfully download developer backup file
+9. Analyze package.json for sensitive information, dependencies, and configuration
 
 ### Techniques used
 - **Enumeration**
+- **Bruteforce**
 - **URL exploration**
 - **Null byte injection**
 - **Backup file exploitation**
@@ -20,6 +22,7 @@
 - Web Browser
 - URL encoding knowledge
 - Keyboard
+- Dirb
 
 ## vulnerabilities
 

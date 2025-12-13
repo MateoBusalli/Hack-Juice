@@ -39,8 +39,7 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - **Remediation fixes**
 - **Best security practices**
 
-## All completed challenges
-- Web3 Sandbox
+## All completed challenges (difficulty level 3 and above)
 - Login Admin
 - Error Handling
 - Score Board
@@ -99,6 +98,8 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - NoSQL Manipulation
 - NoSQL Exfiltration
 - Kill Chatbot
+- Blocked RCE DoS
+- Successful RCE DoS
 
 Please note that only the challenges with a difficulty level of 3 or higher are documented in this repository.
 
