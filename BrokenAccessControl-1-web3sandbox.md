@@ -26,7 +26,7 @@
 - Frontend navigation controls
 
 ### Severity level
-- **Low**: No authentication bypass or data exposure, but demonstrates weak access control
+- **$$\color{#56F000}{\text{Low}}$$**: No authentication bypass or data exposure, but demonstrates weak access control
 
 ## risks
 

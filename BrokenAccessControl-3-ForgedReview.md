@@ -37,7 +37,7 @@
 - User session management
 
 ### Severity level
-- **Medium**: Enables review fraud, reputation manipulation, and user impersonation
+- $$\color{#FCE83A}{\text{Medium}}$$: Enables review fraud, reputation manipulation, and user impersonation
 
 ## risks
 
