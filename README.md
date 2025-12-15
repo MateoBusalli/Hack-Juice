@@ -30,6 +30,10 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - **Vulnerability type**
 - **Affected components**
 - **Severity level**
+    - **$$\color{#FF3838}{\text{Critical}}$$**: Critical severity
+    - **$$\color{#FFB302}{\text{High}}$$**: High severity
+    - **$$\color{#FCE83A}{\text{Medium}}$$**: Medium severity
+    - **$$\color{#56F000}{\text{Low}}$$**: Low severity
 
 ### risks
 - **Business impact**
