@@ -35,7 +35,7 @@
 - Input sanitization layer
 
 ### Severity level
-- **Medium**: Allows bypassing file type restrictions to access protected files
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Allows bypassing file type restrictions to access protected files
 
 ## risks
 

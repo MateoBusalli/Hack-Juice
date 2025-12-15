@@ -60,7 +60,7 @@ fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
 - Like verification logic
 
 ### Severity level
-- **Medium**: Allows manipulation of review popularity metrics
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Allows manipulation of review popularity metrics
 
 ## risks
 

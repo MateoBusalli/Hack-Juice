@@ -38,7 +38,7 @@
 - Review ownership verification
 
 ### Severity level
-- **High**: Allows unauthorized modification of multiple database records simultaneously, bypassing access controls
+- **$$\color{#FFB302}{\text{High}}$$**: Allows unauthorized modification of multiple database records simultaneously, bypassing access controls
 
 ## risks
 

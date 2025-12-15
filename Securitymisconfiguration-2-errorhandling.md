@@ -32,7 +32,7 @@
 - Application logging
 
 ### Severity level
-- **Medium**: Exposes technical details that facilitate more sophisticated attacks
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Exposes technical details that facilitate more sophisticated attacks
 
 ## risks
 

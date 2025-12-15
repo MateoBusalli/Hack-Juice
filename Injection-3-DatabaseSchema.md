@@ -35,7 +35,7 @@
 - SQL query builder
 
 ### Severity level
-- **Critical**: Complete database schema exposure allows targeted attacks on all tables
+- **$$\color{#FF3838}{\text{Critical}}$$**: Complete database schema exposure allows targeted attacks on all tables
 
 ## risks
 

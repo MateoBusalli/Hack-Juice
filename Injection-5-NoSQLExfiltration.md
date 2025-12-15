@@ -32,7 +32,7 @@
 - Access control mechanism
 
 ### Severity level
-- **High**: Allows unauthorized access to all customer orders
+- **$$\color{#FFB302}{\text{High}}$$**: Allows unauthorized access to all customer orders
 
 ## risks
 

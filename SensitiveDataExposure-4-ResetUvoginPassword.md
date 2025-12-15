@@ -36,7 +36,7 @@
 - Personal information protection
 
 ### Severity level
-- **High**: Allows account takeover thanks to publicly available historical data
+- **$$\color{#FFB302}{\text{High}}$$**: Allows account takeover thanks to publicly available historical data
 
 ## risks
 

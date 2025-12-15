@@ -30,7 +30,7 @@
 - SQL query construction
 
 ### Severity level
-- **Critical**: Complete authentication bypass with administrative access, allowing full system compromise
+- **$$\color{#FF3838}{\text{Critical}}$$**: Complete authentication bypass with administrative access, allowing full system compromise
 
 ## risks
 

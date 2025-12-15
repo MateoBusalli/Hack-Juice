@@ -38,7 +38,7 @@
 - User credentials database
 
 ### Severity level
-- **Critical**: Complete bypass of both authentication factors allowing full account compromise
+- **$$\color{#FF3838}{\text{Critical}}$$**: Complete bypass of both authentication factors allowing full account compromise
 
 ## risks
 

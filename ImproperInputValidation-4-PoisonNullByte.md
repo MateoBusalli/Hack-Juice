@@ -35,7 +35,7 @@
 - FTP file serving endpoint
 
 ### Severity level
-- **Medium**: Allows access to restricted files
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Allows access to restricted files
 
 ## risks
 

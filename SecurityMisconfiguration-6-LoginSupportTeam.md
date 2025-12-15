@@ -46,7 +46,7 @@
 - Access control for sensitive files
 
 ### Severity level
-- **High**: Compromises support team account thanks to exposed password database and weak password
+- **$$\color{#FFB302}{\text{High}}$$**: Compromises support team account thanks to exposed password database and weak password
 
 ## risks
 

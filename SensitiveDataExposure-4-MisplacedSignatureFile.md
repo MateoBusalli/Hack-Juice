@@ -31,7 +31,7 @@
 - Authentication/authorization for sensitive files
 
 ### Severity level
-- **High**: Exposes confidential business acquisition documents to unauthorized parties
+- **$$\color{#FFB302}{\text{High}}$$**: Exposes confidential business acquisition documents to unauthorized parties
 
 ## risks
 

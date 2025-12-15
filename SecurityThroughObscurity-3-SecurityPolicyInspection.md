@@ -33,7 +33,7 @@
 - Privacy policy page implementation
 
 ### Severity level
-- **Low**: While demonstrating weak access control, only exposes policy document with minimal business impact
+- **$$\color{#56F000}{\text{Low}}$$**: While demonstrating weak access control, only exposes policy document with minimal business impact
 
 ## risks
 

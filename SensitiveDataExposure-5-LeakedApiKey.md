@@ -41,7 +41,7 @@
 - Social media automated posting
 
 ### Severity level
-- **Critical**: Hard coded API key exposed in public repository allowing unauthorized API access
+- **$$\color{#FF3838}{\text{Critical}}$$**: Hard coded API key exposed in public repository allowing unauthorized API access
 
 ## risks
 

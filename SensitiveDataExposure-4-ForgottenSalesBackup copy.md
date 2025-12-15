@@ -36,7 +36,7 @@
 - Coupon code storage
 
 ### Severity level
-- **High**: Exposes historical coupon codes and discount patterns enabling potential coupon fraud
+- **$$\color{#FFB302}{\text{High}}$$**: Exposes historical coupon codes and discount patterns enabling potential coupon fraud
 
 ## risks
 

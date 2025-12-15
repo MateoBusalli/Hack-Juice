@@ -38,7 +38,7 @@
 - FTP directory access controls
 
 ### Severity level
-- **Medium - High**: Exposes application configuration, dependencies, and potential vulnerabilities
+- **$$\color{#FCE83A}{\text{Medium}}$$ - $$\color{#FFB302}{\text{High}}$$**: Exposes application configuration, dependencies, and potential vulnerabilities
 
 ## risks
 

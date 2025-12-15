@@ -46,7 +46,7 @@
 - Regular expression evaluation engine
 
 ### Severity level
-- **Critical**: Successful RCE exploitation causing complete service denial through DoS attack
+- **$$\color{#FF3838}{\text{Critical}}$$**: Successful RCE exploitation causing complete service denial through DoS attack
 
 ## risks
 

@@ -45,7 +45,7 @@
 - `orderLinesData` parameter processing
 
 ### Severity level
-- **High**: Attempted RCE mitigated by timeout mechanism but still demonstrates vulnerable code path
+- **$$\color{#FFB302}{\text{High}}$$**: Attempted RCE mitigated by timeout mechanism but still demonstrates vulnerable code path
 
 ## risks
 

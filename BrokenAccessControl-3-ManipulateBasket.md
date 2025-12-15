@@ -42,7 +42,7 @@
 - BasketId parameter handling
 
 ### Severity level
-- **High**: Unauthorized modification of other users shopping baskets without proper access control validation
+- **$$\color{#FFB302}{\text{High}}$$**: Unauthorized modification of other users shopping baskets without proper access control validation
 
 ## risks
 

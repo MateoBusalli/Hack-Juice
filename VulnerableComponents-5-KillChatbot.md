@@ -28,7 +28,7 @@
 - User input sanitization layer
 
 ### Severity level
-- **Critical**: Arbitrary code execution in chatbot, allowing complete bot disruption and potential server side impacts affecting all users
+- **$$\color{#FF3838}{\text{Critical}}$$**: Arbitrary code execution in chatbot, allowing complete bot disruption and potential server side impacts affecting all users
 
 ## risks
 

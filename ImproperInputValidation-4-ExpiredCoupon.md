@@ -38,7 +38,7 @@
 - E-commerce checkout process
 
 ### Severity level
-- **Medium**: Allows use of expired coupons causing unauthorized discounts
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Allows use of expired coupons causing unauthorized discounts
 
 ## risks
 

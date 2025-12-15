@@ -40,7 +40,7 @@
 - Package dependency management
 
 ### Severity level
-- **High**: Known XSS vulnerabilities in outdated library can be exploited
+- **$$\color{#FFB302}{\text{High}}$$**: Known XSS vulnerabilities in outdated library can be exploited
 
 ## risks
 

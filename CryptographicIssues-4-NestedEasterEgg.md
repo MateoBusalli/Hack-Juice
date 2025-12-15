@@ -37,7 +37,7 @@
 - Easter egg obfuscation implementation
 
 ### Severity level
-- **Low**: While demonstrating weak cryptography, only exposes easter egg content with no business impact
+- **$$\color{#56F000}{\text{Low}}$$**: While demonstrating weak cryptography, only exposes easter egg content with no business impact
 
 ## risks
 

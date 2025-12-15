@@ -31,7 +31,7 @@
 - Input validation layer
 
 ### Severity level
-- **Critical**: Complete authentication bypass allowing account takeover of any user
+- **$$\color{#FF3838}{\text{Critical}}$$**: Complete authentication bypass allowing account takeover of any user
 
 ## risks
 

@@ -34,7 +34,7 @@
 - User authentication/authorization system
 
 ### Severity level
-- $$\color{#FCE83A}{\text{Medium}}$$: Allows impersonation for feedback submission, potential for fraud and reputation manipulation
+- **$$\color{#FCE83A}{\text{Medium}}$$**: Allows impersonation for feedback submission, potential for fraud and reputation manipulation
 
 ## risks
 

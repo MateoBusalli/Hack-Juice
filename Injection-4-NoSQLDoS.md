@@ -32,7 +32,7 @@
 - `$where` clause execution context
 
 ### Severity level
-- **High**: Allows server resource exhaustion and denial of service attacks, affecting availability for all users
+- **$$\color{#FFB302}{\text{High}}$$**: Allows server resource exhaustion and denial of service attacks, affecting availability for all users
 
 ## risks
 

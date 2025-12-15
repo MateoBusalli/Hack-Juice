@@ -39,7 +39,7 @@
 - Z85 encoding implementation
 
 ### Severity level
-- **High**: Enables unlimited fraudulent discounts causing direct financial loss
+- **$$\color{#FFB302}{\text{High}}$$**: Enables unlimited fraudulent discounts causing direct financial loss
 
 ## risks
 

@@ -43,7 +43,7 @@
 - External information disclosure (StackOverflow, Pastebin)
 
 ### Severity level
-- **Critical**: Passwords logged in plaintext and leaked publicly allowing account compromise
+- **$$\color{#FF3838}{\text{Critical}}$$**: Passwords logged in plaintext and leaked publicly allowing account compromise
 
 ## risks
 

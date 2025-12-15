@@ -38,7 +38,7 @@
 - Product safety information management
 
 ### Severity level
-- **High**: Exposes dangerous product information and enables SQL injection to access all data including deleted records
+- **$$\color{#FFB302}{\text{High}}$$**: Exposes dangerous product information and enables SQL injection to access all data including deleted records
 
 ## risks
 

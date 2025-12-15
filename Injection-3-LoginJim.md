@@ -30,7 +30,7 @@
 - Password verification logic
 
 ### Severity level
-- **Critical**: Complete authentication bypass allowing account takeover
+- **$$\color{#FF3838}{\text{Critical}}$$**: Complete authentication bypass allowing account takeover
 
 ## risks
 

@@ -36,7 +36,7 @@
 - Authorization mechanism for log access
 
 ### Severity level
-- **Critical**: Combines SQL injection with access to sensitive logs containing user activities and potential credentials
+- **$$\color{#FF3838}{\text{Critical}}$$**: Combines SQL injection with access to sensitive logs containing user activities and potential credentials
 
 ## risks
 
