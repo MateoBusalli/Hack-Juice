@@ -32,7 +32,7 @@
 - Rate limiting on login attempts
 
 ### Severity level
-- **High**: Predictable password pattern allows unauthorized access to user account without brute force
+- **High**: Predictable password pattern allows unauthorized access to user account without bruteforce
 
 ## risks
 

@@ -33,7 +33,7 @@
 - User authentication system
 
 ### Severity level
-- **High**: Allows account takeover through easily discoverable security answers
+- **High**: Allows account takeover thanks to easily discoverable security answers
 
 ## risks
 

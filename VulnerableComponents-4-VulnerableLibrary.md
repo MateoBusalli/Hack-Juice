@@ -40,7 +40,7 @@
 - Package dependency management
 
 ### Severity level
-- **High**: Known XSS vulnerabilities in outdated sanitization library can be exploited
+- **High**: Known XSS vulnerabilities in outdated library can be exploited
 
 ## risks
 

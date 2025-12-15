@@ -32,7 +32,7 @@
 - Access control mechanism
 
 ### Severity level
-- **High**: Allows unauthorized access to all customer orders, exposing sensitive business and personal data
+- **High**: Allows unauthorized access to all customer orders
 
 ## risks
 

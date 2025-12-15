@@ -46,7 +46,7 @@
 - Access control for sensitive files
 
 ### Severity level
-- **High**: Compromises support team account through exposed password database and weak password
+- **High**: Compromises support team account thanks to exposed password database and weak password
 
 ## risks
 

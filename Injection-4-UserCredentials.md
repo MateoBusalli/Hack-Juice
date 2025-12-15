@@ -36,7 +36,7 @@
 - TOTP secret storage
 
 ### Severity level
-- **Critical**: Complete user database compromise including passwords, roles, and 2FA secrets
+- **Critical**: Complete user database compromise including passwords, roles, and totp secrets
 
 ## risks
 

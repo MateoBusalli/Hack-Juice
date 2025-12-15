@@ -36,7 +36,7 @@
 - Coupon code storage
 
 ### Severity level
-- **Medium**: Exposes historical coupon codes and discount patterns enabling potential coupon fraud
+- **High**: Exposes historical coupon codes and discount patterns enabling potential coupon fraud
 
 ## risks
 

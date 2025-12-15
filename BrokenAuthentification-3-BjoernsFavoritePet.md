@@ -32,7 +32,7 @@
 - Account recovery process
 
 ### Severity level
-- **High**: Allows complete account takeover of admin account through publicly available information
+- **High**: Allows complete account takeover of admin account thanks to publicly available information
 
 ## risks
 

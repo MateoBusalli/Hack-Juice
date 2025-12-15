@@ -45,7 +45,7 @@
 - `orderLinesData` parameter processing
 
 ### Severity level
-- **Critical**: Attempted RCE mitigated by timeout mechanism but still demonstrates vulnerable code path
+- **High**: Attempted RCE mitigated by timeout mechanism but still demonstrates vulnerable code path
 
 ## risks
 

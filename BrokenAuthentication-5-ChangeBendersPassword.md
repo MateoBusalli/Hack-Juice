@@ -38,7 +38,7 @@
 - Authorization mechanism
 
 ### Severity level
-- **High**: Allows changing user passwords without knowing current password, enabling account takeover
+- **High**: Allows changing user passwords without knowing current password, allowing account takeover
 
 ## risks
 

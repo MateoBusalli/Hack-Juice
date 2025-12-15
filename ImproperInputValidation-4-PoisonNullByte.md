@@ -35,7 +35,7 @@
 - FTP file serving endpoint
 
 ### Severity level
-- **Medium**: Enables access to restricted files, potential information disclosure
+- **Medium**: Allows access to restricted files
 
 ## risks
 

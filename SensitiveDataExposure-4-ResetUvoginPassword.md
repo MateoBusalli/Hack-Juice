@@ -36,7 +36,7 @@
 - Personal information protection
 
 ### Severity level
-- **High**: Enables account takeover through publicly available historical data
+- **High**: Allows account takeover thanks to publicly available historical data
 
 ## risks
 
