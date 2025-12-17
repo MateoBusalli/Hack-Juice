@@ -14,7 +14,7 @@
 ### Techniques used
 - **Parameter manipulation**
 - **User ID spoofing**
-- **Client-side security bypass**
+- **Client side security bypass**
 - **HTTP request tampering**
 
 ### Tools used

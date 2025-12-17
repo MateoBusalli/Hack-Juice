@@ -11,12 +11,12 @@
 8. Change system date to March 8, 2022
 9. Add items to cart
 10. Apply expired coupon `WMNSDY2022` at checkout
-11. Successfully redeem expired coupon due to client-side validation only
+11. Successfully redeem expired coupon due to client side validation only
 
 ### Techniques used
 - **Code exploration**
 - **OSINT**
-- **Client-side manipulation**
+- **Client side manipulation**
 - **Time-based bypass**
 
 ### Tools used
