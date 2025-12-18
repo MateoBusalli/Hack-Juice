@@ -16,7 +16,7 @@
 - **Cryptographic analysis**
 - **Base64 decoding**
 - **ROT13 cipher decoding**
-- **Multi-layer encoding detection**
+- **Multi layer encoding detection**
 
 ### Tools used
 - Web Browser

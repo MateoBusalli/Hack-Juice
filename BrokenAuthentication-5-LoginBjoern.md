@@ -49,27 +49,20 @@
 
 ### Risk mitigation strategies
 - Enforce strong, unpredictable password policies
-- Prohibit passwords based on user information (email, username, etc.)
+- Prohibit passwords based on user information
 - Implement password complexity requirements
-- Implement multi-factor authentication for all accounts
 - Monitor for unauthorized access attempts
 - Implement account lockout after failed login attempts
 - Use password strength meters during registration
 - Implement CAPTCHA to prevent automated attacks
 
-### Remediation fixes
-
-
 ### Best security practices
-- **Enforce strong password policies** that prevent predictable patterns
-- **Validate passwords against common patterns** (email derivatives, reversed text, simple encoding)
-- **Implement password complexity requirements** (minimum length, character types, entropy)
-- **Require MFA for all accounts** to add additional security layer
-- **Use modern password hashing algorithms** (bcrypt, Argon2, PBKDF2)
-- **Conduct regular security assessments** of authentication mechanisms
-- **Implement password breach detection** using services like Have I Been Pwned API
-- **Educate users about password security** and common weak patterns
-- **Implement rate limiting** on authentication endpoints
-- **Log and monitor authentication events** for suspicious activity
-- **Prevent password reuse** across different accounts
-- **Require password changes** for accounts with potentially compromised credentials
+- Enforce strong password policies that prevent predictable patterns
+- Validate passwords against common patterns
+- Implement password complexity requirements
+- Require multi factor auth for all accounts to add additional security layer
+- Educate users about password security and common weak patterns
+- Implement rate limiting on authentication endpoints
+- Log and monitor authentication events for suspicious activity
+- Prevent password reuse across different accounts
+- Require password changes for accounts with potentially compromised credentials
