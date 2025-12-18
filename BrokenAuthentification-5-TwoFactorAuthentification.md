@@ -47,9 +47,7 @@
 - **Account takeover**: Full unauthorized access to protected accounts
 - **False security assurance**: 2FA provides no actual protection when implemented incorrectly
 - **Data breach**: Access to sensitive user data and operations
-- **Regulatory violations**: Failure of security controls required by compliance standards
 - **Reputational catastrophe**: 2FA marketed as security feature but easily bypassed
-- **Legal liability**: Breach of duty to protect user accounts
 - **Financial loss**: Unauthorized transactions and data theft
 
 ## actions

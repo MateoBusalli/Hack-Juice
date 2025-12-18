@@ -3,8 +3,8 @@
 ### Steps followed
 1. Navigate to login page at `/#/login`
 2. Perform SQL injection to login as support user
-3. Enter injection payload in email field: `support'--`
-4. Enter any password (will be ignored by SQL comment)
+3. Enter injection payload in email field: `support@juice-sh.op'--`
+4. Enter any password (will be ignored)
 5. Successfully bypass authentication and login as support
 6. Navigate to `/support/logs` endpoint
 7. Browse available log files

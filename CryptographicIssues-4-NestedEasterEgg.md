@@ -21,8 +21,8 @@
 ### Tools used
 - Web Browser
 - Command line (bash)
-- `base64` command-line utility
-- `tr` (translate) command for ROT13
+- `base64` command line utility
+- `tr` command for ROT13
 - Keyboard
 
 ## vulnerabilities

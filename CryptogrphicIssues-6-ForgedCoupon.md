@@ -7,7 +7,7 @@
 4. Extract sample coupon codes from backup file
 5. Decode sample coupons using Z85 decoder (https://cryptii.com/pipes/z85-encoder)
 6. Identify pattern: coupons encode date and discount (e.g., `JUL13-10` = July 2013, 10% off)
-7. Forge new coupon code for current date: `DEC25-80` (December 25, 80% discount)
+7. Forge new coupon code for current date: `DEC25-80` (December 2025, 80% discount)
 8. Encode forged coupon using Z85 encoder
 9. Apply forged coupon code during checkout
 10. Successfully receive unauthorized 80% discount
