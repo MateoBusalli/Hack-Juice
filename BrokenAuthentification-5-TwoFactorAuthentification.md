@@ -18,7 +18,7 @@
 
 ### Tools used
 - Web Browser
-- TOTP authenticator app (Google Authenticator, Authy, etc.)
+- TOTP authenticator app
 - Keyboard
 - Previously obtained credentials database
 

