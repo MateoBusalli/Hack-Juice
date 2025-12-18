@@ -47,7 +47,7 @@
 ## actions
 
 ### Risk mitigation strategies
-- Remove UserId from client-controlled parameters
+- Remove UserId from client controlled parameters
 - Implement rate limiting on feedback submissions
 - Add monitoring for suspicious feedback patterns
 
@@ -60,8 +60,8 @@
 
 ### Best security practices
 - Never trust client-provided user identifiers
-- Use JWT or similar tokens for API authentication
-- Validate authorization on every server-side operation
+- Use JWT or similar tokens for API authentication 
+- Validate authorization on every server side operation
 - Regular security audits of all API endpoints
 
 ### Flag

