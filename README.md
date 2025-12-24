@@ -60,6 +60,7 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - DOM XSS
 - Login Jim
 - Login Bender
+- Login Bjoern
 - Poison Null Byte
 - Easter Egg
 - Forgotten Sales Backup
@@ -80,11 +81,13 @@ Each markdown file follows a comprehensive structure to provide clarity, detaile
 - Christmas Special
 - Zero Stars
 - Vulnerable Library
+- Legacy Typosquatting
 - Access Log
 - Repetitive Registration
 - Upload Type
 - Empty User Registration
 - Outdated Allowlist
+- Admin Registration
 - Login Support Team
 - Forged Coupon
 - Expired Coupon
